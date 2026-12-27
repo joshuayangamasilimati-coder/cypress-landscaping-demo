@@ -1,51 +1,59 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#173c2b">
-<meta name="description" content="Unofficial website concept for Cypress Landscaping & Irrigation Inc.">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#173b2b">
+<meta name="description" content="An unofficial visual website concept for Cypress Landscaping & Irrigation Inc.">
 <title>Cypress Landscaping & Irrigation | Website Concept</title>
 <style>
-:root{--forest:#173c2b;--leaf:#39734d;--lime:#d6e8a8;--cream:#f7f6ef;--ink:#1d2a22;--muted:#657268;--white:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-.notice{background:#fff3cd;color:#594400;text-align:center;padding:9px 16px;font-size:13px;font-weight:700}
-header{background:var(--forest);color:white;padding:18px max(5vw,20px);display:flex;justify-content:space-between;align-items:center;gap:20px;position:sticky;top:0;z-index:3}
-.brand{font-weight:800;letter-spacing:.2px;line-height:1.2}.brand small{display:block;color:var(--lime);font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-top:5px}
-nav{display:flex;gap:24px;align-items:center}nav a{color:#fff;text-decoration:none;font-size:14px}
-.hero{background:linear-gradient(110deg,rgba(15,48,32,.94),rgba(27,82,52,.78)),radial-gradient(ellipse at 80% 20%,#9bbd72,transparent 45%);color:white;padding:92px max(7vw,24px) 100px;min-height:510px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:36px}
-.eyebrow{color:var(--lime);text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:800}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.04;letter-spacing:-2px;margin:16px 0 20px;max-width:720px}
-.hero p{font-size:18px;color:#e4eee5;max-width:600px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.btn{display:inline-block;border-radius:999px;padding:13px 21px;text-decoration:none;font-weight:750;background:var(--lime);color:var(--forest)}
-.btn.alt{background:transparent;color:#fff;border:1px solid #c8dccb}
-.art{width:100%;max-width:440px;justify-self:center;filter:drop-shadow(0 22px 24px #0a241a66)}
-section{padding:76px max(7vw,24px)}.section-head{max-width:650px;margin-bottom:34px}.section-head h2{font-size:clamp(29px,4vw,42px);line-height:1.1;margin:8px 0 12px;color:var(--forest)}.section-head p{color:var(--muted)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;padding:26px;border-radius:18px;border:1px solid #e7e8df;box-shadow:0 8px 25px #1c3b2510}.card .icon{font-size:30px}.card h3{color:var(--forest);margin:12px 0 6px}.card p{color:var(--muted);margin:0}
-.band{background:#e9efdf;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.band h2{font-size:clamp(30px,4vw,44px);line-height:1.1;color:var(--forest);margin:10px 0}.band p{color:#536456}
-.checks{padding:0;list-style:none}.checks li{padding:8px 0}.checks li:before{content:"✓";font-weight:900;color:var(--leaf);margin-right:10px}
-.contact{background:var(--forest);color:white;text-align:center}.contact h2{font-size:clamp(30px,4vw,44px);margin:8px}.contact p{color:#dbe8dd;max-width:650px;margin:12px auto 24px}
-footer{padding:25px 20px;text-align:center;color:#6a756b;font-size:13px}
-.demo-label{display:inline-block;background:#fff3cd;color:#594400;border:1px solid #e8d58b;padding:7px 12px;border-radius:8px;font-size:12px;font-weight:800}
-@media(max-width:760px){header{align-items:flex-start;flex-direction:column}nav{gap:16px;flex-wrap:wrap}.hero{grid-template-columns:1fr;padding-top:65px}.art{max-width:300px}.cards,.band{grid-template-columns:1fr}.band{gap:12px}section{padding:58px 22px}}
+:root{--pine:#173b2b;--deep:#10291f;--moss:#6f8d52;--lime:#d4e6a5;--cream:#f7f6ef;--ink:#1d2a22;--muted:#66736a;--white:#fff;--line:#e6e8df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}.notice{background:#fff0c9;color:#604915;text-align:center;padding:9px 16px;font-size:12px;font-weight:800;letter-spacing:.04em}
+header{position:sticky;top:0;z-index:10;background:rgba(23,59,43,.97);color:white;padding:15px max(5vw,20px);display:flex;justify-content:space-between;align-items:center;gap:20px;backdrop-filter:blur(12px)}
+.brand{font-weight:850;line-height:1.15;letter-spacing:-.02em}.brand small{display:block;color:var(--lime);font-size:10px;letter-spacing:.17em;text-transform:uppercase;margin-top:5px}
+nav{display:flex;gap:25px;align-items:center}nav a{text-decoration:none;font-size:13px;color:#edf3e8;font-weight:650}nav a:hover{color:var(--lime)}
+.pill{display:inline-flex;text-decoration:none;align-items:center;justify-content:center;border-radius:999px;padding:13px 20px;font-weight:800;font-size:14px;background:var(--lime);color:var(--deep);border:1px solid transparent}
+.pill.outline{background:transparent;color:white;border-color:#ffffff80}
+.hero{min-height:630px;display:grid;grid-template-columns:1fr 1fr;background:var(--deep);color:white;overflow:hidden}
+.hero-copy{padding:90px 7vw 82px max(7vw,24px);align-self:center}.eyebrow{color:var(--lime);font-size:12px;font-weight:850;letter-spacing:.18em;text-transform:uppercase}
+h1{font-size:clamp(42px,5.8vw,76px);line-height:.99;letter-spacing:-.055em;margin:18px 0 22px;max-width:690px}
+.hero p{color:#d8e2d7;max-width:540px;font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero-photo{position:relative;min-height:500px;background:linear-gradient(90deg,var(--deep),transparent 35%),url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1500&q=85') center/cover}
+.photo-note{position:absolute;right:22px;bottom:22px;background:#10291fdd;color:white;padding:9px 13px;border-radius:10px;font-size:11px;max-width:240px}
+.trust{display:flex;justify-content:center;gap:clamp(22px,6vw,80px);flex-wrap:wrap;padding:22px;background:#e9efdf;color:var(--pine);font-size:13px;font-weight:800}
+section{padding:88px max(7vw,24px)}.intro{max-width:700px;margin-bottom:38px}.intro h2,.split h2,.contact h2{font-size:clamp(32px,4vw,48px);line-height:1.08;letter-spacing:-.04em;color:var(--pine);margin:10px 0 14px}.intro p,.split p{color:var(--muted)}
+.gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:16px}.shot{position:relative;min-height:300px;border-radius:20px;overflow:hidden;background:#dce5d6}.shot img{width:100%;height:100%;min-height:300px;object-fit:cover;display:block;transition:transform .5s}.shot:hover img{transform:scale(1.04)}.shot span{position:absolute;left:14px;bottom:14px;background:#11291fdd;color:white;padding:7px 11px;border-radius:8px;font-size:11px;font-weight:750}
+.services{background:#fff}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 10px 28px #173b2b0a}.card img{width:100%;height:210px;object-fit:cover;display:block}.card-body{padding:23px}.num{color:var(--moss);font-size:11px;font-weight:900;letter-spacing:.15em}.card h3{color:var(--pine);font-size:21px;margin:8px 0}.card p{color:var(--muted);margin:0;font-size:14px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.split img{width:100%;height:430px;object-fit:cover;border-radius:22px}.ticks{list-style:none;padding:0;margin:22px 0}.ticks li{padding:8px 0;color:#425247}.ticks li:before{content:"✓";font-weight:900;color:var(--moss);margin-right:12px}
+.contact{background:var(--pine);color:white;text-align:center}.contact h2{color:white;max-width:750px;margin:12px auto}.contact p{color:#dbe7d9;max-width:650px;margin:0 auto 26px}.contact .eyebrow{color:var(--lime)}
+footer{padding:25px max(7vw,24px);text-align:center;color:#68766b;font-size:12px}
+@media(max-width:850px){.hero{grid-template-columns:1fr}.hero-copy{padding:68px 25px 55px}.hero-photo{min-height:350px;background-image:linear-gradient(0deg,var(--deep),transparent 30%),url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1200&q=85')}.gallery{grid-template-columns:1fr 1fr}.shot:first-child{grid-column:span 2}.cards{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr;gap:28px}nav{gap:13px}nav a{font-size:12px}}
+@media(max-width:560px){header{align-items:flex-start;flex-direction:column}nav{width:100%;justify-content:space-between}.hero{min-height:0}.hero-photo{min-height:280px}.trust{justify-content:flex-start;padding:18px 24px}.gallery,.cards{grid-template-columns:1fr}.shot:first-child{grid-column:auto}.shot,.shot img{min-height:250px}section{padding:65px 22px}.split img{height:300px}}
 </style>
 </head>
-<body>
-<div class="notice">UNOFFICIAL WEBSITE CONCEPT • Design preview only • Not affiliated with or approved by the business</div>
-<header><div class="brand">Cypress Landscaping & Irrigation<small>Outdoor spaces • Concept design</small></div><nav><a href="#services">Services</a><a href="#approach">Our approach</a><a href="#contact">Contact</a></nav></header>
+<body id="top">
+<div class="notice">UNOFFICIAL WEBSITE CONCEPT · DESIGN PREVIEW ONLY · NOT APPROVED BY THE BUSINESS</div>
+<header><div class="brand">Cypress Landscaping & Irrigation<small>Outdoor spaces · Concept design</small></div><nav><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#approach">Approach</a><a href="#contact">Contact</a></nav></header>
 <main>
 <section class="hero">
-<div><div class="eyebrow">A greener outdoor experience</div><h1>Make your outdoor space feel like home.</h1><p>A clean, welcoming website concept for a landscaping and irrigation company—designed to help visitors explore outdoor services and understand the next step.</p><div class="actions"><a class="btn" href="#services">Explore services</a><a class="btn alt" href="#contact">Get in touch</a></div><p style="font-size:12px;color:#c9d9cc;margin-top:20px">Sample wording only. Service details and contact information require business-owner approval.</p></div>
-<svg class="art" viewBox="0 0 440 360" role="img" aria-label="Illustration of a landscaped garden"><defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#c8df9a"/><stop offset="1" stop-color="#5b9863"/></linearGradient></defs><rect x="20" y="28" width="400" height="300" rx="28" fill="#dce9c6"/><circle cx="328" cy="91" r="42" fill="#f4d98a"/><path d="M20 245 Q115 165 220 235 T420 218 V328 H20Z" fill="#7cac68"/><path d="M20 275 Q130 205 235 270 T420 255 V328 H20Z" fill="#3f7950"/><path d="M110 328 Q170 260 220 267 Q270 260 330 328" fill="#d9c99c"/><g fill="#285b3b"><circle cx="94" cy="180" r="44"/><circle cx="130" cy="158" r="52"/><circle cx="166" cy="183" r="40"/><circle cx="300" cy="190" r="48"/><circle cx="338" cy="166" r="53"/><circle cx="371" cy="196" r="38"/></g><g fill="#8ebc70"><circle cx="116" cy="146" r="18"/><circle cx="150" cy="174" r="15"/><circle cx="322" cy="148" r="20"/><circle cx="355" cy="185" r="17"/></g><g fill="#f6e8b5"><circle cx="72" cy="270" r="5"/><circle cx="88" cy="286" r="4"/><circle cx="365" cy="273" r="5"/><circle cx="344" cy="292" r="4"/></g></svg>
+<div class="hero-copy"><div class="eyebrow">A greener outdoor experience</div><h1>Make room for a little more nature.</h1><p>A fresh, welcoming website concept showing how a landscaping and irrigation business could present outdoor services, share project photography and help visitors take the next step.</p><div class="actions"><a class="pill" href="#services">Explore the concept ↓</a><a class="pill outline" href="#contact">View contact section</a></div></div>
+<div class="hero-photo"><div class="photo-note">Illustrative stock photography — not verified company work.</div></div>
 </section>
-<section id="services"><div class="section-head"><div class="eyebrow" style="color:var(--leaf)">What visitors can explore</div><h2>Outdoor care, clearly presented.</h2><p>These example service categories illustrate how the business could organize its offerings. They must be checked and edited by the business before use.</p></div><div class="cards">
-<article class="card"><div class="icon">🌿</div><h3>Landscape care</h3><p>Example content for garden and outdoor-space maintenance.</p></article>
-<article class="card"><div class="icon">💧</div><h3>Irrigation solutions</h3><p>Example content for watering-system planning and care.</p></article>
-<article class="card"><div class="icon">🌳</div><h3>Outdoor improvements</h3><p>Example content for helping shape inviting outdoor areas.</p></article>
+<div class="trust"><span>✦ Clear service presentation</span><span>✦ Mobile-friendly layout</span><span>✦ Easy-to-find contact area</span></div>
+<section id="gallery"><div class="intro"><div class="eyebrow" style="color:#6f8d52">Visual direction</div><h2>Let the outdoor spaces do the talking.</h2><p>These sample images demonstrate the look and feel of a project gallery. They are illustrative stock photos, not photographs of projects completed by Cypress Landscaping & Irrigation.</p></div>
+<div class="gallery">
+<div class="shot"><img loading="lazy" src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1100&q=85" alt="Illustrative landscaped garden"><span>Illustrative garden image</span></div>
+<div class="shot"><img loading="lazy" src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=900&q=85" alt="Illustrative green lawn"><span>Illustrative lawn image</span></div>
+<div class="shot"><img loading="lazy" src="https://images.unsplash.com/photo-1599685315640-7ec7b5a5b8f3?auto=format&fit=crop&w=900&q=85" alt="Illustrative outdoor garden"><span>Illustrative outdoor image</span></div>
 </div></section>
-<section class="band" id="approach"><div><div class="eyebrow" style="color:var(--leaf)">A simple visitor journey</div><h2>Good design makes the next step easy.</h2><p>A business website should answer three questions quickly: what the company offers, where it works, and how a customer can reach the right person.</p></div><ul class="checks"><li>Clear service descriptions</li><li>Real project photos supplied by the business</li><li>Accurate service-area information</li><li>Approved phone, email and enquiry links</li><li>Mobile-friendly layout</li></ul></section>
-<section class="contact" id="contact"><span class="demo-label">DEMO PLACEHOLDER</span><h2>Ready to plan your outdoor project?</h2><p>This contact section is a layout preview. The business's verified contact details and enquiry method should be added only with its permission.</p><a class="btn" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">Back to top</a></section>
+<section class="services" id="services"><div class="intro"><div class="eyebrow" style="color:#6f8d52">Service showcase</div><h2>Make it simple to see what you offer.</h2><p>Example service categories only. The business owner would need to confirm the actual services and wording before this concept could become an official website.</p></div>
+<div class="cards">
+<article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=85" alt="Illustrative garden care photo"><div class="card-body"><div class="num">01 / SAMPLE CATEGORY</div><h3>Landscape care</h3><p>Example content for garden and outdoor-space maintenance.</p></div></article>
+<article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1599685315640-7ec7b5a5b8f3?auto=format&fit=crop&w=900&q=85" alt="Illustrative garden watering photo"><div class="card-body"><div class="num">02 / SAMPLE CATEGORY</div><h3>Irrigation solutions</h3><p>Example content for watering-system planning and care.</p></div></article>
+<article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=900&q=85" alt="Illustrative outdoor improvement photo"><div class="card-body"><div class="num">03 / SAMPLE CATEGORY</div><h3>Outdoor improvements</h3><p>Example content for shaping inviting outdoor areas.</p></div></article>
+</div></section>
+<section id="approach"><div class="split"><img loading="lazy" src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=1200&q=85" alt="Illustrative landscaped lawn"><div><div class="eyebrow" style="color:#6f8d52">A simple visitor journey</div><h2>Good design makes the next step easy.</h2><p>A useful business website should quickly answer what the company does, where it works and how customers can get in touch.</p><ul class="ticks"><li>Verified service descriptions</li><li>Real project photos supplied with permission</li><li>Accurate service-area information</li><li>Owner-approved phone, email and enquiry links</li><li>Responsive design for phones and computers</li></ul></div></div></section>
+<section class="contact" id="contact"><div class="eyebrow">Contact section preview</div><h2>Ready to plan your next outdoor project?</h2><p>This is a design placeholder. The company’s verified contact details and a working enquiry method should be added only after the business owner approves them.</p><a class="pill" href="#top">Back to top ↑</a></section>
 </main>
-<footer>Unofficial concept website prepared as a design sample. Not the official website of Cypress Landscaping & Irrigation Inc. All service descriptions, photos, contact details and business claims require owner verification and approval.</footer>
+<footer>Unofficial website concept prepared as a design sample. Not the official website of Cypress Landscaping & Irrigation Inc. Stock images are illustrative and do not represent company projects. All service descriptions, photos, contact details and business claims require owner verification and approval.</footer>
 </body></html>
